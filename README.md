@@ -2,11 +2,19 @@
 
 **Modular Full-Stack Platform for Web, Mobile, and IoT Solutions**
 
-This repository contains the full codebase of the **Neetechs** ecosystem. Built to be scalable, maintainable, and adaptable for a range of services such as resume builders, restaurant management, trackers, and more.
+This public repository introduces the **Neetechs** ecosystem and is the designated distribution repository for approved application release packages. Proprietary application source repositories remain private. The historical development overview below describes the ecosystem, not a guarantee that every component is publicly available.
 
 ---
 
-## 🧱 Monorepo Structure
+## Application downloads
+
+- [Explore Neetechs applications](https://neetechs.com)
+- [Published application releases](https://github.com/jihadelsayed/Neetechs/releases)
+- [Distribution and release policy](docs/application-distribution.md)
+
+Neetechs Desktop is intended to manage installation and updates of independently versioned programs. Web applications open through the website or Desktop catalog. Download availability depends on actual published releases; this documentation does not announce a production release.
+
+## 🧱 Historical ecosystem structure
 
 ```
 Neetechs_Accounts/    # User auth, sessions, login via phone/email, subdomain-aware
@@ -37,7 +45,9 @@ Neetechs_React/       # Alternate frontend (React, experimental/tested UI)
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Historical developer setup (authorized developers only)
+
+Private modules require appropriate repository access. These commands are not customer installation instructions.
 
 ```bash
 # Clone
@@ -91,5 +101,3 @@ Palestinian-Syrian developer passionate about full-stack systems, AI, and resili
 
 Licensed under the [GPL-3.0 License](LICENSE).
 
-
-Get-ChildItem *.json | Rename-Item -NewName { $_.BaseName + "_transcript" + $_.Extension }
