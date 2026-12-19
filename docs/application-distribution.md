@@ -23,3 +23,7 @@ Public release assets can be downloaded without a Neetechs or GitHub account. Pr
 Obtain software through the official catalog or release page. Verify publisher signatures and checksums before installation. Never install a package that fails verification. Report suspected security issues privately through an official Neetechs support channel.
 
 No release readiness or current platform availability is implied by this document.
+
+## Distribution clarification
+
+Django provides the authoritative application catalog, verified release URLs and server-side premium licensing. The website and Desktop consume the catalog; customers download directly from these public GitHub Releases without a GitHub account or token. Independent tags also include `vault-v1.0.0` (example only). Prefer Nuitka for Python packages. Require SHA-256 and trusted publisher signatures for standalone Windows installers and portable ZIPs. Do not distribute private source or credentials. Keep distribution provider replaceable by Cloudflare R2. No release is announced by this change.

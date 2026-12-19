@@ -101,3 +101,6 @@ Palestinian-Syrian developer passionate about full-stack systems, AI, and resili
 
 Licensed under the [GPL-3.0 License](LICENSE).
 
+## Distribution clarification
+
+Django provides the authoritative application catalog, verified release URLs and server-side premium licensing. The website and Desktop consume the catalog; customers download directly from these public GitHub Releases without a GitHub account or token. Independent tags also include `vault-v1.0.0` (example only). Prefer Nuitka for Python packages. Require SHA-256 and trusted publisher signatures for standalone Windows installers and portable ZIPs. Do not distribute private source or credentials. Keep distribution provider replaceable by Cloudflare R2. No release is announced by this change.
