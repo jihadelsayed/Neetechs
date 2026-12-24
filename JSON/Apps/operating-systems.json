@@ -65,36 +65,47 @@
     {
       "id": "environment",
       "description": {
-        "en": "Native Wayland desktop environment for Debian 13 AMD64. All ten automated tests passed; the full session, screen locking and physical hardware remain unqualified. This package is not a bootable operating system.",
-        "ar": "بيئة سطح مكتب Wayland أصلية لديبيان 13 AMD64. نجحت الاختبارات الآلية العشرة، ولم تُختبر الجلسة الكاملة وقفل الشاشة والعتاد الفعلي بعد. هذه الحزمة ليست نظام تشغيل قابلاً للإقلاع.",
-        "sv": "Inbyggd Wayland-skrivbordsmiljö för Debian 13 AMD64. Alla tio automatiska tester godkändes; fullständig session, skärmlås och fysisk hårdvara är ännu inte kvalificerade. Paketet är inte ett startbart operativsystem.",
-        "de": "Native Wayland-Desktopumgebung für Debian 13 AMD64. Alle zehn automatisierten Tests waren erfolgreich; die vollständige Sitzung, Bildschirmsperre und physische Hardware sind noch nicht geprüft. Dieses Paket ist kein bootfähiges Betriebssystem.",
-        "es": "Entorno de escritorio nativo Wayland para Debian 13 AMD64. Se superaron las diez pruebas automatizadas; la sesión completa, el bloqueo de pantalla y el hardware físico aún no están validados. Este paquete no es un sistema operativo arrancable.",
-        "fr": "Environnement de bureau Wayland natif pour Debian 13 AMD64. Les dix tests automatisés ont réussi ; la session complète, le verrouillage de l’écran et le matériel physique restent à valider. Ce paquet n’est pas un système d’exploitation amorçable.",
-        "pt": "Ambiente de desktop Wayland nativo para Debian 13 AMD64. Os dez testes automatizados passaram; a sessão completa, o bloqueio de tela e o hardware físico ainda não foram validados. Este pacote não é um sistema operacional inicializável.",
-        "ru": "Нативная среда рабочего стола Wayland для Debian 13 AMD64. Все десять автоматизированных тестов пройдены; полноценный сеанс, блокировка экрана и физическое оборудование ещё не проверены. Этот пакет не является загрузочной ОС.",
-        "zh": "适用于 Debian 13 AMD64 的原生 Wayland 桌面环境。十项自动化测试均已通过，但完整会话、锁屏及实际硬件尚未验证。此软件包不是可启动的操作系统。"
+        "en": "Experimental Wayland desktop environment for Debian 13 AMD64, added next to your current desktop. Automated tests, installation and the upgrade from 0.2.0 passed on a clean Debian 13. Login, screen unlocking and real computers are untested. This package is not a bootable operating system.",
+        "ar": "بيئة سطح مكتب Wayland تجريبية لديبيان 13 AMD64 تُضاف إلى جانب سطح مكتبك الحالي. نجحت الاختبارات الآلية والتثبيت والترقية من 0.2.0 على ديبيان 13 نظيف. لم يُختبر تسجيل الدخول وفتح قفل الشاشة والأجهزة الحقيقية. هذه الحزمة ليست نظام تشغيل قابلاً للإقلاع.",
+        "sv": "Experimentell Wayland-skrivbordsmiljö för Debian 13 AMD64 som läggs till bredvid ditt nuvarande skrivbord. Automatiska tester, installation och uppgradering från 0.2.0 godkändes på en ren Debian 13. Inloggning, upplåsning av skärmen och riktiga datorer är inte testade. Paketet är inte ett startbart operativsystem.",
+        "de": "Experimentelle Wayland-Desktopumgebung für Debian 13 AMD64, die neben dem vorhandenen Desktop installiert wird. Automatisierte Tests, Installation und das Upgrade von 0.2.0 waren auf einem sauberen Debian 13 erfolgreich. Anmeldung, Entsperren des Bildschirms und echte Computer sind nicht getestet. Dieses Paket ist kein bootfähiges Betriebssystem.",
+        "es": "Entorno de escritorio Wayland experimental para Debian 13 AMD64 que se añade junto a tu escritorio actual. Las pruebas automatizadas, la instalación y la actualización desde 0.2.0 se superaron en un Debian 13 limpio. No se han probado el inicio de sesión, el desbloqueo de pantalla ni equipos reales. Este paquete no es un sistema operativo arrancable.",
+        "fr": "Environnement de bureau Wayland expérimental pour Debian 13 AMD64, ajouté à côté de votre bureau actuel. Les tests automatisés, l’installation et la mise à niveau depuis 0.2.0 ont réussi sur un Debian 13 propre. La connexion, le déverrouillage de l’écran et les ordinateurs réels ne sont pas testés. Ce paquet n’est pas un système d’exploitation amorçable.",
+        "pt": "Ambiente de desktop Wayland experimental para Debian 13 AMD64, adicionado ao lado do seu desktop atual. Os testes automatizados, a instalação e a atualização a partir da 0.2.0 passaram em um Debian 13 limpo. Login, desbloqueio de tela e computadores reais não foram testados. Este pacote não é um sistema operacional inicializável.",
+        "ru": "Экспериментальная среда рабочего стола Wayland для Debian 13 AMD64, которая добавляется к текущему рабочему столу. Автоматические тесты, установка и обновление с версии 0.2.0 успешно пройдены на чистой Debian 13. Вход в систему, разблокировка экрана и реальные компьютеры не проверялись. Этот пакет не является загрузочной ОС.",
+        "zh": "适用于 Debian 13 AMD64 的实验性 Wayland 桌面环境，可与现有桌面并存。自动化测试、安装以及从 0.2.0 的升级均已在全新的 Debian 13 上通过。登录、屏幕解锁和真实电脑尚未测试。此软件包不是可启动的操作系统。"
       },
       "release": {
-        "version": "0.1.0",
-        "tag": "environment-v0.1.0",
-        "asset": "neetechs-environment_0.1.0_amd64.deb",
+        "version": "0.3.0",
+        "tag": "environment-v0.3.0",
+        "asset": "neetechs-environment_0.3.0_amd64.deb",
         "kind": "deb",
         "architecture": "AMD64",
-        "sizeBytes": 182258,
-        "sha256": "8518650e9210f823c8f92ce41416dbea9baefa05fc66c600ba7032e4cade2849",
+        "sizeBytes": 1006536,
+        "sha256": "4eca3711aab2f5bcf2c86ca556249fdbc4380c53314b171013e99ff58353bec6",
         "channel": "alpha",
         "notice": {
-          "en": "Verify the checksum before use. Publisher signature verification is pending; ARM64 is not available.",
-          "ar": "تحقق من المجموع الاختباري قبل الاستخدام. التحقق من توقيع الناشر معلق، ولا يتوفر ARM64.",
-          "sv": "Verifiera kontrollsumman före användning. Verifiering av utgivarens signatur återstår; ARM64 finns inte tillgängligt.",
-          "de": "Vor der Nutzung die Prüfsumme überprüfen. Die Prüfung der Herausgebersignatur steht noch aus; ARM64 ist nicht verfügbar.",
-          "es": "Verifica la suma de comprobación antes de usarlo. Está pendiente la verificación de la firma del editor; ARM64 no está disponible.",
-          "fr": "Vérifiez la somme de contrôle avant utilisation. La vérification de la signature de l’éditeur est en attente ; ARM64 n’est pas disponible.",
-          "pt": "Verifique a soma de verificação antes de usar. A verificação da assinatura do publicador está pendente; ARM64 não está disponível.",
-          "ru": "Перед использованием проверьте контрольную сумму. Проверка подписи издателя ещё не выполнена; ARM64 недоступна.",
-          "zh": "使用前请验证校验和。发布者签名尚未验证，暂不支持 ARM64。"
+          "en": "Experimental: keep another desktop installed. SHA256SUMS is signed with the Neetechs archive key; the release notes explain how to verify it. ARM64 is not available.",
+          "ar": "إصدار تجريبي: احتفظ بسطح مكتب آخر مثبتاً. ملف SHA256SUMS موقّع بمفتاح أرشيف نيتيكس، وتشرح ملاحظات الإصدار كيفية التحقق منه. لا يتوفر ARM64.",
+          "sv": "Experimentell: behåll ett annat skrivbord installerat. SHA256SUMS är signerad med Neetechs arkivnyckel; versionsinformationen förklarar hur du verifierar den. ARM64 finns inte tillgängligt.",
+          "de": "Experimentell: Behalten Sie einen anderen Desktop installiert. SHA256SUMS ist mit dem Neetechs-Archivschlüssel signiert; die Versionshinweise erklären die Prüfung. ARM64 ist nicht verfügbar.",
+          "es": "Experimental: conserva otro escritorio instalado. SHA256SUMS está firmado con la clave de archivo de Neetechs; las notas de la versión explican cómo verificarlo. ARM64 no está disponible.",
+          "fr": "Expérimental : gardez un autre bureau installé. SHA256SUMS est signé avec la clé d’archive Neetechs ; les notes de version expliquent comment le vérifier. ARM64 n’est pas disponible.",
+          "pt": "Experimental: mantenha outro desktop instalado. O SHA256SUMS é assinado com a chave de arquivo da Neetechs; as notas da versão explicam como verificá-lo. ARM64 não está disponível.",
+          "ru": "Экспериментальная версия: сохраните другой рабочий стол. Файл SHA256SUMS подписан архивным ключом Neetechs; как его проверить, описано в примечаниях к выпуску. ARM64 недоступна.",
+          "zh": "实验版本：请保留另一个桌面环境。SHA256SUMS 已使用 Neetechs 存档密钥签名，验证方法见发行说明。暂不支持 ARM64。"
         }
+      },
+      "installation": {
+        "en": "Install with APT on Debian 13. First add packages.neetechs.com as described in the release notes, then run: sudo apt update, and: sudo apt install neetechs-environment. APT verifies the signature and delivers updates. Real computers are untested.",
+        "ar": "ثبّت الحزمة عبر APT على ديبيان 13. أضف أولاً packages.neetechs.com كما هو موضح في ملاحظات الإصدار، ثم شغّل: sudo apt update ثم: sudo apt install neetechs-environment. يتحقق APT من التوقيع ويوفر التحديثات. لم تُختبر الأجهزة الحقيقية.",
+        "sv": "Installera med APT på Debian 13. Lägg först till packages.neetechs.com enligt versionsinformationen och kör sedan: sudo apt update, och: sudo apt install neetechs-environment. APT verifierar signaturen och levererar uppdateringar. Riktiga datorer är inte testade.",
+        "de": "Mit APT unter Debian 13 installieren. Zuerst packages.neetechs.com wie in den Versionshinweisen beschrieben hinzufügen, dann ausführen: sudo apt update, und: sudo apt install neetechs-environment. APT prüft die Signatur und liefert Updates. Echte Computer sind nicht getestet.",
+        "es": "Instala con APT en Debian 13. Primero añade packages.neetechs.com como indican las notas de la versión y luego ejecuta: sudo apt update, y: sudo apt install neetechs-environment. APT verifica la firma y entrega actualizaciones. No se han probado equipos reales.",
+        "fr": "Installez avec APT sur Debian 13. Ajoutez d’abord packages.neetechs.com comme indiqué dans les notes de version, puis exécutez : sudo apt update, et : sudo apt install neetechs-environment. APT vérifie la signature et fournit les mises à jour. Les ordinateurs réels ne sont pas testés.",
+        "pt": "Instale com o APT no Debian 13. Primeiro adicione packages.neetechs.com conforme as notas da versão e depois execute: sudo apt update, e: sudo apt install neetechs-environment. O APT verifica a assinatura e entrega atualizações. Computadores reais não foram testados.",
+        "ru": "Установите через APT в Debian 13. Сначала добавьте packages.neetechs.com, как описано в примечаниях к выпуску, затем выполните: sudo apt update и: sudo apt install neetechs-environment. APT проверяет подпись и доставляет обновления. На реальных компьютерах не тестировалось.",
+        "zh": "在 Debian 13 上通过 APT 安装。请先按发行说明添加 packages.neetechs.com，然后运行：sudo apt update，再运行：sudo apt install neetechs-environment。APT 会验证签名并提供更新。尚未在真实电脑上测试。"
       }
     },
     {
