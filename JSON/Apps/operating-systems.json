@@ -50,17 +50,48 @@
     {
       "id": "core",
       "description": {
-        "en": "Standalone local service layer. Runs without Neetechs Environment or a Neetechs OS image.",
-        "ar": "طبقة خدمات محلية مستقلة تعمل دون بيئة Neetechs أو صورة نظام Neetechs.",
-        "sv": "Fristående lokalt tjänstelager utan krav på Neetechs Environment eller en Neetechs OS-avbild.",
-        "de": "Eigenständige lokale Diensteschicht ohne Neetechs Environment oder Neetechs-OS-Abbild.",
-        "es": "Capa de servicios locales independiente, sin Neetechs Environment ni una imagen de Neetechs OS.",
-        "fr": "Couche de services locaux autonome, sans Neetechs Environment ni image Neetechs OS.",
-        "pt": "Camada de serviços locais independente, sem Neetechs Environment ou imagem do Neetechs OS.",
-        "ru": "Автономный слой локальных служб без Neetechs Environment или образа Neetechs OS.",
-        "zh": "独立本地服务层，无需 Neetechs Environment 或 Neetechs OS 镜像。"
+        "en": "Local service shared by Neetechs applications on Debian 13 AMD64. It keeps the sign-in in the desktop keyring and gives each application only what you allow. It runs without a Neetechs account, Neetechs OS, Environment or Desktop. No released application uses it yet.",
+        "ar": "خدمة محلية مشتركة بين تطبيقات Neetechs على ديبيان 13 AMD64. تحفظ تسجيل الدخول في حافظة مفاتيح سطح المكتب وتعطي كل تطبيق ما تسمح به فقط. تعمل دون حساب Neetechs ودون Neetechs OS أو Environment أو Desktop. لا يستخدمها أي تطبيق منشور بعد.",
+        "sv": "Lokal tjänst som delas av Neetechs-appar på Debian 13 AMD64. Den sparar inloggningen i skrivbordets nyckelring och ger varje app bara det du tillåter. Den fungerar utan Neetechs-konto, Neetechs OS, Environment eller Desktop. Ingen publicerad app använder den ännu.",
+        "de": "Lokaler Dienst, den Neetechs-Anwendungen unter Debian 13 AMD64 gemeinsam nutzen. Er bewahrt die Anmeldung im Schlüsselbund des Desktops auf und gibt jeder Anwendung nur, was Sie erlauben. Er läuft ohne Neetechs-Konto, Neetechs OS, Environment oder Desktop. Noch nutzt ihn keine veröffentlichte Anwendung.",
+        "es": "Servicio local compartido por las aplicaciones de Neetechs en Debian 13 AMD64. Guarda el inicio de sesión en el llavero del escritorio y da a cada aplicación solo lo que permites. Funciona sin cuenta de Neetechs, Neetechs OS, Environment ni Desktop. Ninguna aplicación publicada lo usa todavía.",
+        "fr": "Service local partagé par les applications Neetechs sur Debian 13 AMD64. Il conserve la connexion dans le trousseau du bureau et ne donne à chaque application que ce que vous autorisez. Il fonctionne sans compte Neetechs, Neetechs OS, Environment ni Desktop. Aucune application publiée ne l’utilise encore.",
+        "pt": "Serviço local compartilhado pelos aplicativos Neetechs no Debian 13 AMD64. Guarda o login no chaveiro do desktop e dá a cada aplicativo apenas o que você permite. Funciona sem conta Neetechs, Neetechs OS, Environment ou Desktop. Nenhum aplicativo publicado o usa ainda.",
+        "ru": "Локальная служба, общая для приложений Neetechs в Debian 13 AMD64. Она хранит вход в связке ключей рабочего стола и даёт каждому приложению только то, что вы разрешили. Работает без учётной записи Neetechs, Neetechs OS, Environment и Desktop. Пока ни одно выпущенное приложение её не использует.",
+        "zh": "Neetechs 应用在 Debian 13 AMD64 上共享的本地服务。它将登录信息保存在桌面密钥环中，只向每个应用提供您允许的内容。无需 Neetechs 帐户、Neetechs OS、Environment 或 Desktop 即可运行。目前尚无已发布的应用使用它。"
       },
-      "release": null
+      "release": {
+        "version": "0.1.0",
+        "tag": "core-v0.1.0",
+        "asset": "neetechs-core_0.1.0_amd64.deb",
+        "kind": "deb",
+        "architecture": "AMD64",
+        "sizeBytes": 1264424,
+        "sha256": "43748cd81b0da6acb26a3de307888db19408aaed367d298d860d6ee94f92da57",
+        "channel": "preview",
+        "notice": {
+          "en": "Preview: no external security review has been made. Programs you run yourself can read what Core stores for you; it is not a sandbox. SHA256SUMS is signed with the Neetechs archive key. Windows and ARM64 packages are not available.",
+          "ar": "نسخة معاينة: لم تُجرَ مراجعة أمنية خارجية. البرامج التي تشغّلها بنفسك يمكنها قراءة ما يحفظه Core لك، فهو ليس بيئة معزولة. ملف SHA256SUMS موقّع بمفتاح أرشيف Neetechs. لا تتوفر حزم Windows وARM64.",
+          "sv": "Förhandsversion: ingen extern säkerhetsgranskning har gjorts. Program som du själv kör kan läsa det Core sparar åt dig; det är ingen sandlåda. SHA256SUMS är signerad med Neetechs arkivnyckel. Paket för Windows och ARM64 finns inte.",
+          "de": "Vorschau: Es gab keine externe Sicherheitsprüfung. Programme, die Sie selbst ausführen, können lesen, was Core für Sie speichert; es ist keine Sandbox. SHA256SUMS ist mit dem Neetechs-Archivschlüssel signiert. Pakete für Windows und ARM64 gibt es nicht.",
+          "es": "Versión preliminar: no se ha hecho una revisión de seguridad externa. Los programas que ejecutas pueden leer lo que Core guarda para ti; no es un entorno aislado. SHA256SUMS está firmado con la clave de archivo de Neetechs. No hay paquetes para Windows ni ARM64.",
+          "fr": "Préversion : aucun audit de sécurité externe n’a été réalisé. Les programmes que vous lancez peuvent lire ce que Core conserve pour vous ; ce n’est pas un bac à sable. SHA256SUMS est signé avec la clé d’archive Neetechs. Il n’y a pas de paquet pour Windows ni ARM64.",
+          "pt": "Prévia: não houve revisão de segurança externa. Programas que você executa podem ler o que o Core guarda para você; ele não é uma sandbox. O SHA256SUMS é assinado com a chave de arquivo da Neetechs. Não há pacotes para Windows nem ARM64.",
+          "ru": "Предварительная версия: внешняя проверка безопасности не проводилась. Программы, которые вы запускаете, могут читать то, что Core хранит для вас; это не песочница. SHA256SUMS подписан архивным ключом Neetechs. Пакетов для Windows и ARM64 нет.",
+          "zh": "预览版：尚未进行外部安全审查。您自己运行的程序可以读取 Core 为您保存的内容；它不是沙盒。SHA256SUMS 已使用 Neetechs 存档密钥签名。暂无 Windows 和 ARM64 软件包。"
+        }
+      },
+      "installation": {
+        "en": "Install with APT on Debian 13. First add packages.neetechs.com as described in the release notes, then run: sudo apt update, and: sudo apt install neetechs-core. Core is off until you turn it on for your user: systemctl --user enable --now neetechs-core.",
+        "ar": "ثبّت الحزمة عبر APT على ديبيان 13. أضف أولاً packages.neetechs.com كما هو موضح في ملاحظات الإصدار، ثم شغّل: sudo apt update ثم: sudo apt install neetechs-core. يبقى Core متوقفاً حتى تشغّله لحسابك على الجهاز: systemctl --user enable --now neetechs-core.",
+        "sv": "Installera med APT på Debian 13. Lägg först till packages.neetechs.com enligt versionsinformationen och kör sedan: sudo apt update, och: sudo apt install neetechs-core. Core är avstängt tills du slår på det för din användare: systemctl --user enable --now neetechs-core.",
+        "de": "Mit APT unter Debian 13 installieren. Zuerst packages.neetechs.com wie in den Versionshinweisen beschrieben hinzufügen, dann ausführen: sudo apt update, und: sudo apt install neetechs-core. Core bleibt aus, bis Sie es für Ihren Benutzer einschalten: systemctl --user enable --now neetechs-core.",
+        "es": "Instala con APT en Debian 13. Primero añade packages.neetechs.com como indican las notas de la versión y luego ejecuta: sudo apt update, y: sudo apt install neetechs-core. Core está apagado hasta que lo actives para tu usuario: systemctl --user enable --now neetechs-core.",
+        "fr": "Installez avec APT sur Debian 13. Ajoutez d’abord packages.neetechs.com comme indiqué dans les notes de version, puis exécutez : sudo apt update, et : sudo apt install neetechs-core. Core reste arrêté jusqu’à ce que vous l’activiez pour votre utilisateur : systemctl --user enable --now neetechs-core.",
+        "pt": "Instale com o APT no Debian 13. Primeiro adicione packages.neetechs.com conforme as notas da versão e depois execute: sudo apt update, e: sudo apt install neetechs-core. O Core fica desligado até você ativá-lo para o seu usuário: systemctl --user enable --now neetechs-core.",
+        "ru": "Установите через APT в Debian 13. Сначала добавьте packages.neetechs.com, как описано в примечаниях к выпуску, затем выполните: sudo apt update и: sudo apt install neetechs-core. Core выключен, пока вы не включите его для своего пользователя: systemctl --user enable --now neetechs-core.",
+        "zh": "在 Debian 13 上通过 APT 安装。请先按发行说明添加 packages.neetechs.com，然后运行：sudo apt update，再运行：sudo apt install neetechs-core。Core 默认关闭，需要为您的用户启用：systemctl --user enable --now neetechs-core。"
+      }
     },
     {
       "id": "environment",
