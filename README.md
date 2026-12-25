@@ -10,6 +10,7 @@ This public repository introduces the **Neetechs** ecosystem and is the designat
 
 - [Explore Neetechs applications](https://neetechs.com)
 - [Published application releases](https://github.com/jihadelsayed/Neetechs/releases)
+- Operating system previews: [Neetechs OS 0.2.0](https://github.com/jihadelsayed/Neetechs/releases/tag/os-v0.2.0), [Neetechs Complete 0.1.0](https://github.com/jihadelsayed/Neetechs/releases/tag/complete-v0.1.0) (OS and Core), [Environment 0.3.0](https://github.com/jihadelsayed/Neetechs/releases/tag/environment-v0.3.0), [Core 0.1.0](https://github.com/jihadelsayed/Neetechs/releases/tag/core-v0.1.0)
 - [Distribution and release policy](docs/application-distribution.md)
 
 Neetechs Desktop is intended to manage installation and updates of independently versioned programs. Web applications open through the website or Desktop catalog. Download availability depends on actual published releases; this documentation does not announce a production release.
