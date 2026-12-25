@@ -141,6 +141,26 @@
         "pt": "Instale com o APT no Debian 13. Primeiro adicione packages.neetechs.com conforme as notas da versão e depois execute: sudo apt update, e: sudo apt install neetechs-environment. O APT verifica a assinatura e entrega atualizações. Computadores reais não foram testados.",
         "ru": "Установите через APT в Debian 13. Сначала добавьте packages.neetechs.com, как описано в примечаниях к выпуску, затем выполните: sudo apt update и: sudo apt install neetechs-environment. APT проверяет подпись и доставляет обновления. На реальных компьютерах не тестировалось.",
         "zh": "在 Debian 13 上通过 APT 安装。请先按发行说明添加 packages.neetechs.com，然后运行：sudo apt update，再运行：sudo apt install neetechs-environment。APT 会验证签名并提供更新。尚未在真实电脑上测试。"
+      },
+      "aptRelease": {
+        "version": "0.3.1",
+        "asset": "neetechs-environment_0.3.1_amd64.deb",
+        "kind": "deb",
+        "architecture": "AMD64",
+        "sizeBytes": 1022252,
+        "sha256": "0db4a14cc4d7edee555d5c05fade4c856d406f3c3f7654ae94ff0676278f7ce7",
+        "channel": "alpha",
+        "notice": {
+          "en": "Experimental: keep another desktop installed. Version 0.3.1 passed 41 automated build tests and installation in a disposable Debian 13 client. The package is available from the signed Neetechs APT archive; prefer APT for verified updates. Physical hardware and ARM64 are not qualified.",
+          "ar": "إصدار تجريبي: احتفظ بسطح مكتب آخر مثبتاً. اجتاز الإصدار 0.3.1 اختبارات البناء الآلية الـ41 والتثبيت في بيئة ديبيان 13 مؤقتة. الحزمة متاحة من أرشيف APT الموقّع الخاص بـ Neetechs؛ يُفضّل استخدام APT للتحقق من التحديثات. لم يُعتمد العتاد الفعلي أو ARM64.",
+          "sv": "Experimentell: behåll ett annat skrivbord installerat. Version 0.3.1 klarade 41 automatiserade byggtester och installation i en tillfällig Debian 13-miljö. Paketet finns i Neetechs signerade APT-arkiv; använd helst APT för verifierade uppdateringar. Fysisk hårdvara och ARM64 är inte kvalificerade.",
+          "de": "Experimentell: Behalten Sie eine andere Desktopumgebung installiert. Version 0.3.1 bestand 41 automatisierte Build-Tests und die Installation in einer temporären Debian-13-Umgebung. Das Paket ist im signierten Neetechs-APT-Archiv verfügbar; verwenden Sie vorzugsweise APT für verifizierte Updates. Physische Hardware und ARM64 sind nicht qualifiziert.",
+          "es": "Experimental: conserva otro escritorio instalado. La versión 0.3.1 superó 41 pruebas automatizadas de compilación y la instalación en un entorno temporal de Debian 13. El paquete está disponible en el archivo APT firmado de Neetechs; utiliza preferiblemente APT para actualizaciones verificadas. El hardware físico y ARM64 no están validados.",
+          "fr": "Expérimental : conservez un autre bureau installé. La version 0.3.1 a réussi 41 tests automatisés de compilation et l’installation dans un environnement Debian 13 temporaire. Le paquet est disponible dans l’archive APT signée de Neetechs ; privilégiez APT pour les mises à jour vérifiées. Le matériel physique et ARM64 ne sont pas qualifiés.",
+          "pt": "Experimental: mantenha outro ambiente de trabalho instalado. A versão 0.3.1 passou em 41 testes automatizados de compilação e na instalação em um ambiente temporário Debian 13. O pacote está disponível no arquivo APT assinado da Neetechs; prefira APT para atualizações verificadas. Hardware físico e ARM64 não foram qualificados.",
+          "ru": "Экспериментальная версия: сохраните другую рабочую среду установленной. Версия 0.3.1 прошла 41 автоматизированный тест сборки и установку во временной среде Debian 13. Пакет доступен в подписанном архиве APT Neetechs; используйте APT для проверенных обновлений. Физическое оборудование и ARM64 не прошли квалификацию.",
+          "zh": "实验版本：请保留另一套已安装的桌面环境。0.3.1 通过了 41 项自动化构建测试，并成功安装在临时 Debian 13 环境中。软件包来自 Neetechs 签名的 APT 归档；建议使用 APT 获取经验证的更新。尚未完成实际硬件与 ARM64 的验证。"
+        }
       }
     },
     {
