@@ -4,47 +4,51 @@
     {
       "id": "os",
       "description": {
-        "en": "Debian 13 operating system with an Xfce desktop in Neetechs colours. Live boot, installation and the installed system passed tests in virtual machines (BIOS and UEFI; English, Swedish, Arabic). Physical hardware is untested. Try the live mode before installing, and back up your data first.",
-        "ar": "نظام تشغيل مبني على ديبيان 13 بسطح مكتب Xfce بألوان نيتيكس. نجح الإقلاع المباشر والتثبيت والنظام المثبت في أجهزة افتراضية (BIOS وUEFI؛ الإنجليزية والسويدية والعربية). لم يُختبر العتاد الفعلي. جرّب الوضع المباشر قبل التثبيت وانسخ بياناتك احتياطياً.",
-        "sv": "Debian 13 med skrivbordet Xfce i Neetechs färger. Live-start, installation och det installerade systemet har klarat tester i virtuella maskiner (BIOS och UEFI; engelska, svenska, arabiska). Fysisk hårdvara är inte testad. Prova live-läget först och säkerhetskopiera dina data.",
-        "de": "Debian-13-Betriebssystem mit Xfce-Desktop in Neetechs-Farben. Live-Start, Installation und das installierte System bestanden Tests in virtuellen Maschinen (BIOS und UEFI; Englisch, Schwedisch, Arabisch). Physische Hardware ist ungetestet. Vor der Installation den Live-Modus testen und Daten sichern.",
-        "es": "Sistema operativo Debian 13 con escritorio Xfce en los colores de Neetechs. El arranque en vivo, la instalación y el sistema instalado superaron pruebas en máquinas virtuales (BIOS y UEFI; inglés, sueco, árabe). El hardware físico no se ha probado. Prueba el modo en vivo antes de instalar y haz una copia de seguridad.",
-        "fr": "Système Debian 13 avec bureau Xfce aux couleurs de Neetechs. Le démarrage live, l’installation et le système installé ont réussi les tests en machines virtuelles (BIOS et UEFI ; anglais, suédois, arabe). Le matériel physique n’est pas testé. Testez le mode live avant l’installation et sauvegardez vos données.",
-        "pt": "Sistema operacional Debian 13 com ambiente Xfce nas cores da Neetechs. A inicialização live, a instalação e o sistema instalado passaram em testes em máquinas virtuais (BIOS e UEFI; inglês, sueco, árabe). O hardware físico não foi testado. Teste o modo live antes de instalar e faça backup dos dados.",
-        "ru": "Операционная система Debian 13 с рабочим столом Xfce в цветах Neetechs. Live-загрузка, установка и установленная система прошли тесты в виртуальных машинах (BIOS и UEFI; английский, шведский, арабский). Физическое оборудование не проверялось. Перед установкой попробуйте live-режим и сделайте резервную копию данных.",
-        "zh": "基于 Debian 13、采用 Neetechs 配色 Xfce 桌面的操作系统。Live 启动、安装和已安装系统已在虚拟机中通过测试（BIOS 和 UEFI；英语、瑞典语、阿拉伯语）。尚未在实际硬件上测试。安装前请先体验 Live 模式并备份数据。"
+        "en": "Debian 13 operating system with the native Neetechs Environment as its desktop. Xfce is included for recovery. Live start, installation, sign-in, screen locking and signed updates passed tests in virtual machines (BIOS and UEFI). Physical hardware is untested. Works without a Neetechs account.",
+        "ar": "نظام تشغيل مبني على ديبيان 13 وسطح مكتبه هو Neetechs Environment الأصلي، مع Xfce للاسترداد. نجح الإقلاع المباشر والتثبيت وتسجيل الدخول وقفل الشاشة والتحديثات الموقّعة في أجهزة افتراضية (BIOS وUEFI). لم يُختبر العتاد الفعلي. يعمل دون حساب Neetechs.",
+        "sv": "Operativsystem baserat på Debian 13 med Neetechs Environment som skrivbord. Xfce ingår för återställning. Live-start, installation, inloggning, skärmlås och signerade uppdateringar har klarat tester i virtuella maskiner (BIOS och UEFI). Fysisk hårdvara är inte testad. Fungerar utan Neetechs-konto.",
+        "de": "Betriebssystem auf Basis von Debian 13 mit dem nativen Neetechs Environment als Desktop. Xfce ist zur Wiederherstellung enthalten. Live-Start, Installation, Anmeldung, Bildschirmsperre und signierte Updates bestanden Tests in virtuellen Maschinen (BIOS und UEFI). Physische Hardware ist ungetestet. Funktioniert ohne Neetechs-Konto.",
+        "es": "Sistema operativo Debian 13 con Neetechs Environment nativo como escritorio. Xfce se incluye para recuperación. El arranque en vivo, la instalación, el inicio de sesión, el bloqueo de pantalla y las actualizaciones firmadas superaron pruebas en máquinas virtuales (BIOS y UEFI). El hardware físico no se ha probado. Funciona sin cuenta de Neetechs.",
+        "fr": "Système Debian 13 avec Neetechs Environment natif comme bureau. Xfce est inclus pour la récupération. Le démarrage live, l’installation, la connexion, le verrouillage de l’écran et les mises à jour signées ont réussi les tests en machines virtuelles (BIOS et UEFI). Le matériel physique n’est pas testé. Fonctionne sans compte Neetechs.",
+        "pt": "Sistema operacional Debian 13 com o Neetechs Environment nativo como ambiente de trabalho. O Xfce está incluído para recuperação. A inicialização live, a instalação, o login, o bloqueio de tela e as atualizações assinadas passaram em testes em máquinas virtuais (BIOS e UEFI). O hardware físico não foi testado. Funciona sem conta Neetechs.",
+        "ru": "Операционная система на базе Debian 13 с собственным рабочим столом Neetechs Environment. Xfce входит в состав для восстановления. Live-загрузка, установка, вход, блокировка экрана и подписанные обновления прошли тесты в виртуальных машинах (BIOS и UEFI). Физическое оборудование не проверялось. Работает без учётной записи Neetechs.",
+        "zh": "基于 Debian 13 的操作系统，以原生 Neetechs Environment 为桌面，并附带 Xfce 用于恢复。Live 启动、安装、登录、锁屏和签名更新已在虚拟机中通过测试（BIOS 和 UEFI）。尚未在实际硬件上测试。无需 Neetechs 账户即可使用。"
       },
       "release": {
-        "version": "0.1.0",
-        "tag": "os-v0.1.0",
-        "asset": "neetechs-desktop-lite-amd64.hybrid.iso",
+        "version": "0.2.0",
+        "tag": "os-v0.2.0",
+        "asset": "neetechs-os-0.2.0-amd64.hybrid.iso",
+        "parts": [
+          "neetechs-os-0.2.0-amd64.hybrid.iso.1.part",
+          "neetechs-os-0.2.0-amd64.hybrid.iso.2.part"
+        ],
         "kind": "iso",
         "architecture": "AMD64",
-        "sizeBytes": 2061582336,
-        "sha256": "3e362cfd9af7eaefcee7369e2991f76db55a2637a573a348e9107ed6e7b30690",
+        "sizeBytes": 2346516480,
+        "sha256": "c8ad7c2a922591567458beab18875cdf749f8c5a9d7b75d1d653c2b8160fcfbf",
         "channel": "preview",
         "notice": {
-          "en": "Verify the checksum before use. Publisher signature verification is pending; ARM64 is not available.",
-          "ar": "تحقق من المجموع الاختباري قبل الاستخدام. التحقق من توقيع الناشر معلق، ولا يتوفر ARM64.",
-          "sv": "Verifiera kontrollsumman före användning. Verifiering av utgivarens signatur återstår; ARM64 finns inte tillgängligt.",
-          "de": "Vor der Nutzung die Prüfsumme überprüfen. Die Prüfung der Herausgebersignatur steht noch aus; ARM64 ist nicht verfügbar.",
-          "es": "Verifica la suma de comprobación antes de usarlo. Está pendiente la verificación de la firma del editor; ARM64 no está disponible.",
-          "fr": "Vérifiez la somme de contrôle avant utilisation. La vérification de la signature de l’éditeur est en attente ; ARM64 n’est pas disponible.",
-          "pt": "Verifique a soma de verificação antes de usar. A verificação da assinatura do publicador está pendente; ARM64 não está disponível.",
-          "ru": "Перед использованием проверьте контрольную сумму. Проверка подписи издателя ещё не выполнена; ARM64 недоступна.",
-          "zh": "使用前请验证校验和。发布者签名尚未验证，暂不支持 ARM64。"
+          "en": "Experimental. The image comes in two parts: download both and join them as the release notes explain. Never write a single part to a USB stick. The SHA-256 is that of the joined file, and SHA256SUMS is signed with the Neetechs archive key. ARM64 is not available.",
+          "ar": "إصدار تجريبي. تأتي الصورة في جزأين: نزّل كليهما وادمجهما كما تشرح ملاحظات الإصدار. لا تكتب جزءاً واحداً فقط على ذاكرة USB. قيمة SHA-256 تخص الملف المدمج، وملف SHA256SUMS موقّع بمفتاح أرشيف Neetechs. لا يتوفر ARM64.",
+          "sv": "Experimentell. Avbilden kommer i två delar: hämta båda och sätt ihop dem enligt versionsinformationen. Skriv aldrig en ensam del till ett USB-minne. SHA-256 gäller den hopsatta filen, och SHA256SUMS är signerad med Neetechs arkivnyckel. ARM64 finns inte.",
+          "de": "Experimentell. Das Abbild besteht aus zwei Teilen: Beide herunterladen und wie in den Versionshinweisen beschrieben zusammenfügen. Niemals einen einzelnen Teil auf einen USB-Stick schreiben. Die SHA-256 gilt für die zusammengefügte Datei; SHA256SUMS ist mit dem Neetechs-Archivschlüssel signiert. ARM64 ist nicht verfügbar.",
+          "es": "Experimental. La imagen viene en dos partes: descarga ambas y únelas como explican las notas de la versión. Nunca grabes una sola parte en una memoria USB. El SHA-256 corresponde al archivo unido y SHA256SUMS está firmado con la clave de archivo de Neetechs. ARM64 no está disponible.",
+          "fr": "Expérimental. L’image est en deux parties : téléchargez-les toutes les deux et assemblez-les comme l’expliquent les notes de version. N’écrivez jamais une seule partie sur une clé USB. Le SHA-256 est celui du fichier assemblé et SHA256SUMS est signé avec la clé d’archive Neetechs. ARM64 n’est pas disponible.",
+          "pt": "Experimental. A imagem vem em duas partes: baixe ambas e junte-as como explicam as notas da versão. Nunca grave uma única parte em um pendrive. O SHA-256 é do arquivo unido, e SHA256SUMS é assinado com a chave de arquivo da Neetechs. ARM64 não está disponível.",
+          "ru": "Экспериментальная версия. Образ состоит из двух частей: скачайте обе и соедините их, как описано в примечаниях к выпуску. Никогда не записывайте одну часть на USB-накопитель. SHA-256 относится к соединённому файлу, а SHA256SUMS подписан архивным ключом Neetechs. ARM64 недоступна.",
+          "zh": "实验版本。镜像分为两个部分：请下载全部两个部分，并按发行说明合并。切勿将单个部分写入 U 盘。SHA-256 对应合并后的文件，SHA256SUMS 由 Neetechs 归档密钥签名。暂不提供 ARM64。"
         }
       },
       "installation": {
-        "en": "Included in the same ISO. Installation passed in virtual machines only; real computers are untested.",
-        "ar": "مضمّنة في ملف ISO نفسه. نجح التثبيت في أجهزة افتراضية فقط، ولم تُختبر الأجهزة الحقيقية.",
-        "sv": "Ingår i samma ISO-fil. Installationen har godkänts endast i virtuella maskiner; riktiga datorer är inte testade.",
-        "de": "Im selben ISO enthalten. Die Installation war nur in virtuellen Maschinen erfolgreich; echte Computer sind nicht getestet.",
-        "es": "Incluida en la misma ISO. La instalación solo se probó en máquinas virtuales; los equipos reales no se han probado.",
-        "fr": "Incluse dans la même ISO. L’installation n’a réussi que dans des machines virtuelles ; les ordinateurs réels ne sont pas testés.",
-        "pt": "Incluída na mesma ISO. A instalação foi testada apenas em máquinas virtuais; computadores reais não foram testados.",
-        "ru": "Входит в тот же ISO-образ. Установка проверена только в виртуальных машинах; на реальных компьютерах не тестировалась.",
-        "zh": "包含在同一 ISO 中。安装仅在虚拟机中通过测试，尚未在真实电脑上测试。"
+        "en": "The same image starts live or installs. Back up your data and try the live mode first. Updates come through signed APT. Installed systems can become Neetechs Complete without reinstalling: sudo apt update, then: sudo apt install neetechs-complete. There is no tested upgrade from 0.1.0; install fresh.",
+        "ar": "الصورة نفسها تعمل مباشرة أو تُثبَّت. انسخ بياناتك احتياطياً وجرّب الوضع المباشر أولاً. تصل التحديثات عبر APT موقّع. يمكن تحويل النظام المثبّت إلى Neetechs Complete دون إعادة تثبيت: sudo apt update ثم: sudo apt install neetechs-complete. لا توجد ترقية مختبرة من 0.1.0؛ ثبّت من جديد.",
+        "sv": "Samma avbild startar live eller installeras. Säkerhetskopiera och prova live-läget först. Uppdateringar kommer via signerad APT. Installerade system kan bli Neetechs Complete utan ominstallation: sudo apt update och sedan: sudo apt install neetechs-complete. Det finns ingen testad uppgradering från 0.1.0; installera från början.",
+        "de": "Dasselbe Abbild startet live oder wird installiert. Vorher Daten sichern und den Live-Modus testen. Updates kommen über signiertes APT. Installierte Systeme werden ohne Neuinstallation zu Neetechs Complete: sudo apt update, danach: sudo apt install neetechs-complete. Ein Upgrade von 0.1.0 ist nicht getestet; bitte neu installieren.",
+        "es": "La misma imagen arranca en vivo o se instala. Haz una copia de seguridad y prueba antes el modo en vivo. Las actualizaciones llegan por APT firmado. Un sistema instalado puede convertirse en Neetechs Complete sin reinstalar: sudo apt update y después: sudo apt install neetechs-complete. No hay actualización probada desde 0.1.0; instala desde cero.",
+        "fr": "La même image démarre en live ou s’installe. Sauvegardez vos données et essayez d’abord le mode live. Les mises à jour arrivent par APT signé. Un système installé peut devenir Neetechs Complete sans réinstallation : sudo apt update, puis : sudo apt install neetechs-complete. Aucune mise à niveau depuis 0.1.0 n’est testée ; réinstallez.",
+        "pt": "A mesma imagem inicia em modo live ou é instalada. Faça backup e teste antes o modo live. As atualizações chegam por APT assinado. Um sistema instalado pode virar Neetechs Complete sem reinstalar: sudo apt update e depois: sudo apt install neetechs-complete. Não há atualização testada a partir da 0.1.0; instale do zero.",
+        "ru": "Один и тот же образ запускается в live-режиме или устанавливается. Сначала сделайте резервную копию и попробуйте live-режим. Обновления приходят через подписанный APT. Установленную систему можно превратить в Neetechs Complete без переустановки: sudo apt update, затем: sudo apt install neetechs-complete. Обновление с 0.1.0 не проверено; устанавливайте заново.",
+        "zh": "同一镜像既可 Live 启动，也可安装。请先备份数据并体验 Live 模式。更新通过签名的 APT 提供。已安装的系统无需重装即可变为 Neetechs Complete：先运行 sudo apt update，再运行 sudo apt install neetechs-complete。从 0.1.0 升级未经测试，请全新安装。"
       }
     },
     {
@@ -142,17 +146,52 @@
     {
       "id": "complete",
       "description": {
-        "en": "Combined installable system with Neetechs OS, Core and Environment. Available only after independent and integration qualification.",
-        "ar": "نظام متكامل قابل للتثبيت يضم Neetechs OS وCore وEnvironment، بعد اجتياز اختبارات المكونات والتكامل.",
-        "sv": "Installerbart system med Neetechs OS, Core och Environment, efter separat verifiering och integrationstest.",
-        "de": "Installierbares Gesamtsystem mit Neetechs OS, Core und Environment nach Einzel- und Integrationstests.",
-        "es": "Sistema instalable con Neetechs OS, Core y Environment, tras las pruebas individuales y de integración.",
-        "fr": "Système installable réunissant Neetechs OS, Core et Environment après validation individuelle et intégration.",
-        "pt": "Sistema instalável com Neetechs OS, Core e Environment após validação individual e integrada.",
-        "ru": "Устанавливаемая система с Neetechs OS, Core и Environment после отдельных и интеграционных испытаний.",
-        "zh": "包含 Neetechs OS、Core 和 Environment 的可安装系统，需通过独立及集成验证。"
+        "en": "Neetechs OS together with Neetechs Core, the local service shared by Neetechs applications. The desktop is the native Neetechs Environment. Installation, Core for several users, and the desktop working on without Core passed tests in virtual machines. Physical hardware is untested. Works offline and without a Neetechs account.",
+        "ar": "نظام Neetechs OS مع Neetechs Core، وهي الخدمة المحلية المشتركة بين تطبيقات Neetechs. سطح المكتب هو Neetechs Environment الأصلي. نجح التثبيت وعمل Core لعدة مستخدمين واستمرار سطح المكتب دون Core في أجهزة افتراضية. لم يُختبر العتاد الفعلي. يعمل دون اتصال ودون حساب Neetechs.",
+        "sv": "Neetechs OS tillsammans med Neetechs Core, den lokala tjänst som Neetechs-appar delar. Skrivbordet är Neetechs Environment. Installation, Core för flera användare och att skrivbordet fungerar utan Core har klarat tester i virtuella maskiner. Fysisk hårdvara är inte testad. Fungerar offline och utan Neetechs-konto.",
+        "de": "Neetechs OS zusammen mit Neetechs Core, dem gemeinsamen lokalen Dienst der Neetechs-Anwendungen. Der Desktop ist das native Neetechs Environment. Installation, Core für mehrere Benutzer und ein ohne Core weiterlaufender Desktop bestanden Tests in virtuellen Maschinen. Physische Hardware ist ungetestet. Funktioniert offline und ohne Neetechs-Konto.",
+        "es": "Neetechs OS junto con Neetechs Core, el servicio local que comparten las aplicaciones de Neetechs. El escritorio es Neetechs Environment nativo. La instalación, Core con varios usuarios y el escritorio funcionando sin Core superaron pruebas en máquinas virtuales. El hardware físico no se ha probado. Funciona sin conexión y sin cuenta de Neetechs.",
+        "fr": "Neetechs OS avec Neetechs Core, le service local partagé par les applications Neetechs. Le bureau est Neetechs Environment natif. L’installation, Core pour plusieurs utilisateurs et le bureau fonctionnant sans Core ont réussi les tests en machines virtuelles. Le matériel physique n’est pas testé. Fonctionne hors ligne et sans compte Neetechs.",
+        "pt": "Neetechs OS com o Neetechs Core, o serviço local compartilhado pelos aplicativos Neetechs. O ambiente de trabalho é o Neetechs Environment nativo. A instalação, o Core com vários usuários e o ambiente funcionando sem o Core passaram em testes em máquinas virtuais. O hardware físico não foi testado. Funciona offline e sem conta Neetechs.",
+        "ru": "Neetechs OS вместе с Neetechs Core — локальной службой, общей для приложений Neetechs. Рабочий стол — собственный Neetechs Environment. Установка, работа Core у нескольких пользователей и работа рабочего стола без Core прошли тесты в виртуальных машинах. Физическое оборудование не проверялось. Работает офлайн и без учётной записи Neetechs.",
+        "zh": "Neetechs OS 与 Neetechs Core（Neetechs 应用共用的本地服务）的组合，桌面为原生 Neetechs Environment。安装、多用户使用 Core 以及桌面在没有 Core 时继续工作均已在虚拟机中通过测试。尚未在实际硬件上测试。可离线使用，无需 Neetechs 账户。"
       },
-      "release": null
+      "release": {
+        "version": "0.1.0",
+        "tag": "complete-v0.1.0",
+        "asset": "neetechs-complete-0.1.0-amd64.hybrid.iso",
+        "parts": [
+          "neetechs-complete-0.1.0-amd64.hybrid.iso.1.part",
+          "neetechs-complete-0.1.0-amd64.hybrid.iso.2.part"
+        ],
+        "kind": "iso",
+        "architecture": "AMD64",
+        "sizeBytes": 2351726592,
+        "sha256": "8bdb44cdeea6e39d5c19419637f64c8201cbe56e1837c54b7e5d14d0722209cc",
+        "channel": "preview",
+        "notice": {
+          "en": "Experimental. The image comes in two parts: download both and join them as the release notes explain. Never write a single part to a USB stick. The SHA-256 is that of the joined file, and SHA256SUMS is signed with the Neetechs archive key. ARM64 is not available.",
+          "ar": "إصدار تجريبي. تأتي الصورة في جزأين: نزّل كليهما وادمجهما كما تشرح ملاحظات الإصدار. لا تكتب جزءاً واحداً فقط على ذاكرة USB. قيمة SHA-256 تخص الملف المدمج، وملف SHA256SUMS موقّع بمفتاح أرشيف Neetechs. لا يتوفر ARM64.",
+          "sv": "Experimentell. Avbilden kommer i två delar: hämta båda och sätt ihop dem enligt versionsinformationen. Skriv aldrig en ensam del till ett USB-minne. SHA-256 gäller den hopsatta filen, och SHA256SUMS är signerad med Neetechs arkivnyckel. ARM64 finns inte.",
+          "de": "Experimentell. Das Abbild besteht aus zwei Teilen: Beide herunterladen und wie in den Versionshinweisen beschrieben zusammenfügen. Niemals einen einzelnen Teil auf einen USB-Stick schreiben. Die SHA-256 gilt für die zusammengefügte Datei; SHA256SUMS ist mit dem Neetechs-Archivschlüssel signiert. ARM64 ist nicht verfügbar.",
+          "es": "Experimental. La imagen viene en dos partes: descarga ambas y únelas como explican las notas de la versión. Nunca grabes una sola parte en una memoria USB. El SHA-256 corresponde al archivo unido y SHA256SUMS está firmado con la clave de archivo de Neetechs. ARM64 no está disponible.",
+          "fr": "Expérimental. L’image est en deux parties : téléchargez-les toutes les deux et assemblez-les comme l’expliquent les notes de version. N’écrivez jamais une seule partie sur une clé USB. Le SHA-256 est celui du fichier assemblé et SHA256SUMS est signé avec la clé d’archive Neetechs. ARM64 n’est pas disponible.",
+          "pt": "Experimental. A imagem vem em duas partes: baixe ambas e junte-as como explicam as notas da versão. Nunca grave uma única parte em um pendrive. O SHA-256 é do arquivo unido, e SHA256SUMS é assinado com a chave de arquivo da Neetechs. ARM64 não está disponível.",
+          "ru": "Экспериментальная версия. Образ состоит из двух частей: скачайте обе и соедините их, как описано в примечаниях к выпуску. Никогда не записывайте одну часть на USB-накопитель. SHA-256 относится к соединённому файлу, а SHA256SUMS подписан архивным ключом Neetechs. ARM64 недоступна.",
+          "zh": "实验版本。镜像分为两个部分：请下载全部两个部分，并按发行说明合并。切勿将单个部分写入 U 盘。SHA-256 对应合并后的文件，SHA256SUMS 由 Neetechs 归档密钥签名。暂不提供 ARM64。"
+        }
+      },
+      "installation": {
+        "en": "The same image starts live or installs. Back up your data first. Already using Neetechs OS 0.2.0? Do not reinstall; run: sudo apt update, then: sudo apt install neetechs-complete. Core starts at your next sign-in, and you can turn it off: systemctl --user disable --now neetechs-core.",
+        "ar": "الصورة نفسها تعمل مباشرة أو تُثبَّت. انسخ بياناتك احتياطياً أولاً. هل تستخدم Neetechs OS 0.2.0؟ لا تُعد التثبيت؛ شغّل: sudo apt update ثم: sudo apt install neetechs-complete. يبدأ Core عند تسجيل الدخول التالي، ويمكنك إيقافه: systemctl --user disable --now neetechs-core.",
+        "sv": "Samma avbild startar live eller installeras. Säkerhetskopiera först. Har du redan Neetechs OS 0.2.0? Installera inte om; kör: sudo apt update och sedan: sudo apt install neetechs-complete. Core startar vid nästa inloggning och kan stängas av: systemctl --user disable --now neetechs-core.",
+        "de": "Dasselbe Abbild startet live oder wird installiert. Vorher Daten sichern. Bereits Neetechs OS 0.2.0? Nicht neu installieren, sondern: sudo apt update, danach: sudo apt install neetechs-complete. Core startet bei der nächsten Anmeldung und lässt sich abschalten: systemctl --user disable --now neetechs-core.",
+        "es": "La misma imagen arranca en vivo o se instala. Haz antes una copia de seguridad. ¿Ya usas Neetechs OS 0.2.0? No reinstales; ejecuta: sudo apt update y después: sudo apt install neetechs-complete. Core arranca en el siguiente inicio de sesión y puedes desactivarlo: systemctl --user disable --now neetechs-core.",
+        "fr": "La même image démarre en live ou s’installe. Sauvegardez d’abord vos données. Vous utilisez déjà Neetechs OS 0.2.0 ? Ne réinstallez pas ; lancez : sudo apt update, puis : sudo apt install neetechs-complete. Core démarre à la prochaine connexion et peut être désactivé : systemctl --user disable --now neetechs-core.",
+        "pt": "A mesma imagem inicia em modo live ou é instalada. Faça backup antes. Já usa o Neetechs OS 0.2.0? Não reinstale; execute: sudo apt update e depois: sudo apt install neetechs-complete. O Core inicia no próximo login e pode ser desligado: systemctl --user disable --now neetechs-core.",
+        "ru": "Один и тот же образ запускается в live-режиме или устанавливается. Сначала сделайте резервную копию. Уже используете Neetechs OS 0.2.0? Не переустанавливайте; выполните: sudo apt update, затем: sudo apt install neetechs-complete. Core запустится при следующем входе, его можно отключить: systemctl --user disable --now neetechs-core.",
+        "zh": "同一镜像既可 Live 启动，也可安装。请先备份数据。已在使用 Neetechs OS 0.2.0？无需重装，请先运行 sudo apt update，再运行 sudo apt install neetechs-complete。Core 将在下次登录时启动，可用以下命令关闭：systemctl --user disable --now neetechs-core。"
+      }
     }
   ]
 }
