@@ -15,17 +15,18 @@
         "zh": "基于 Debian 13 的操作系统，以原生 Neetechs Environment 为桌面，并附带 Xfce 用于恢复。Live 启动、安装、登录、锁屏和签名更新已在虚拟机中通过测试（BIOS 和 UEFI）。尚未在实际硬件上测试。无需 Neetechs 账户即可使用。"
       },
       "release": {
-        "version": "0.2.0",
-        "tag": "os-v0.2.0",
-        "asset": "neetechs-os-0.2.0-amd64.hybrid.iso",
+        "version": "0.2.1",
+        "tag": "os-v0.2.1",
+        "asset": "neetechs-os-0.2.1-amd64.hybrid.iso",
         "parts": [
-          "neetechs-os-0.2.0-amd64.hybrid.iso.1.part",
-          "neetechs-os-0.2.0-amd64.hybrid.iso.2.part"
+          "neetechs-os-0.2.1-amd64.hybrid.iso.1.part",
+          "neetechs-os-0.2.1-amd64.hybrid.iso.2.part"
         ],
         "kind": "iso",
         "architecture": "AMD64",
-        "sizeBytes": 2346516480,
-        "sha256": "c8ad7c2a922591567458beab18875cdf749f8c5a9d7b75d1d653c2b8160fcfbf",
+        "sizeBytes": 2516582400,
+        "sha256": "8de37f4aef1583344976664f7c814ce7adaee49744c168493ec50dcd7c258911",
+        "releasedOn": "2026-12-30",
         "channel": "preview",
         "notice": {
           "en": "Experimental. The image comes in two parts: download both and join them as the release notes explain. Never write a single part to a USB stick. The SHA-256 is that of the joined file, and SHA256SUMS is signed with the Neetechs archive key. ARM64 is not available.",
@@ -40,15 +41,26 @@
         }
       },
       "installation": {
-        "en": "The same image starts live or installs. Back up your data and try the live mode first. Updates come through signed APT. Installed systems can become Neetechs Complete without reinstalling: sudo apt update, then: sudo apt install neetechs-complete. There is no tested upgrade from 0.1.0; install fresh.",
-        "ar": "الصورة نفسها تعمل مباشرة أو تُثبَّت. انسخ بياناتك احتياطياً وجرّب الوضع المباشر أولاً. تصل التحديثات عبر APT موقّع. يمكن تحويل النظام المثبّت إلى Neetechs Complete دون إعادة تثبيت: sudo apt update ثم: sudo apt install neetechs-complete. لا توجد ترقية مختبرة من 0.1.0؛ ثبّت من جديد.",
-        "sv": "Samma avbild startar live eller installeras. Säkerhetskopiera och prova live-läget först. Uppdateringar kommer via signerad APT. Installerade system kan bli Neetechs Complete utan ominstallation: sudo apt update och sedan: sudo apt install neetechs-complete. Det finns ingen testad uppgradering från 0.1.0; installera från början.",
-        "de": "Dasselbe Abbild startet live oder wird installiert. Vorher Daten sichern und den Live-Modus testen. Updates kommen über signiertes APT. Installierte Systeme werden ohne Neuinstallation zu Neetechs Complete: sudo apt update, danach: sudo apt install neetechs-complete. Ein Upgrade von 0.1.0 ist nicht getestet; bitte neu installieren.",
-        "es": "La misma imagen arranca en vivo o se instala. Haz una copia de seguridad y prueba antes el modo en vivo. Las actualizaciones llegan por APT firmado. Un sistema instalado puede convertirse en Neetechs Complete sin reinstalar: sudo apt update y después: sudo apt install neetechs-complete. No hay actualización probada desde 0.1.0; instala desde cero.",
-        "fr": "La même image démarre en live ou s’installe. Sauvegardez vos données et essayez d’abord le mode live. Les mises à jour arrivent par APT signé. Un système installé peut devenir Neetechs Complete sans réinstallation : sudo apt update, puis : sudo apt install neetechs-complete. Aucune mise à niveau depuis 0.1.0 n’est testée ; réinstallez.",
-        "pt": "A mesma imagem inicia em modo live ou é instalada. Faça backup e teste antes o modo live. As atualizações chegam por APT assinado. Um sistema instalado pode virar Neetechs Complete sem reinstalar: sudo apt update e depois: sudo apt install neetechs-complete. Não há atualização testada a partir da 0.1.0; instale do zero.",
-        "ru": "Один и тот же образ запускается в live-режиме или устанавливается. Сначала сделайте резервную копию и попробуйте live-режим. Обновления приходят через подписанный APT. Установленную систему можно превратить в Neetechs Complete без переустановки: sudo apt update, затем: sudo apt install neetechs-complete. Обновление с 0.1.0 не проверено; устанавливайте заново.",
-        "zh": "同一镜像既可 Live 启动，也可安装。请先备份数据并体验 Live 模式。更新通过签名的 APT 提供。已安装的系统无需重装即可变为 Neetechs Complete：先运行 sudo apt update，再运行 sudo apt install neetechs-complete。从 0.1.0 升级未经测试，请全新安装。"
+        "en": "The same image starts live or installs. Back up your data and try the live mode first. Updates come through signed APT. Already using Neetechs OS 0.2.0? Do not reinstall; run: sudo apt update, then: sudo apt upgrade. Installed systems can become Neetechs Complete: sudo apt install neetechs-complete. There is no tested upgrade from 0.1.0; install fresh.",
+        "ar": "الصورة نفسها تعمل مباشرة أو تُثبَّت. انسخ بياناتك احتياطياً وجرّب الوضع المباشر أولاً. تصل التحديثات عبر APT موقّع. هل تستخدم Neetechs OS 0.2.0 بالفعل؟ لا تُعد التثبيت؛ شغّل: sudo apt update ثم: sudo apt upgrade. يمكن تحويل النظام المثبّت إلى Neetechs Complete: sudo apt install neetechs-complete. لا توجد ترقية مختبرة من 0.1.0؛ ثبّت من جديد.",
+        "sv": "Samma avbild startar live eller installeras. Säkerhetskopiera och prova live-läget först. Uppdateringar kommer via signerad APT. Har du redan Neetechs OS 0.2.0? Installera inte om; kör: sudo apt update och sedan: sudo apt upgrade. Installerade system kan bli Neetechs Complete: sudo apt install neetechs-complete. Det finns ingen testad uppgradering från 0.1.0; installera från början.",
+        "de": "Dasselbe Abbild startet live oder wird installiert. Vorher Daten sichern und den Live-Modus testen. Updates kommen über signiertes APT. Sie nutzen bereits Neetechs OS 0.2.0? Nicht neu installieren, sondern ausführen: sudo apt update, danach: sudo apt upgrade. Installierte Systeme werden zu Neetechs Complete mit: sudo apt install neetechs-complete. Ein Upgrade von 0.1.0 ist nicht getestet; bitte neu installieren.",
+        "es": "La misma imagen arranca en vivo o se instala. Haz una copia de seguridad y prueba antes el modo en vivo. Las actualizaciones llegan por APT firmado. ¿Ya usas Neetechs OS 0.2.0? No reinstales; ejecuta: sudo apt update y después: sudo apt upgrade. Un sistema instalado puede convertirse en Neetechs Complete: sudo apt install neetechs-complete. No hay actualización probada desde 0.1.0; instala desde cero.",
+        "fr": "La même image démarre en live ou s’installe. Sauvegardez vos données et essayez d’abord le mode live. Les mises à jour arrivent par APT signé. Vous utilisez déjà Neetechs OS 0.2.0 ? Ne réinstallez pas ; exécutez : sudo apt update, puis : sudo apt upgrade. Un système installé peut devenir Neetechs Complete : sudo apt install neetechs-complete. Aucune mise à niveau depuis 0.1.0 n’est testée ; faites une nouvelle installation.",
+        "pt": "A mesma imagem inicia em modo live ou é instalada. Faça backup dos dados e teste antes o modo live. As atualizações chegam por APT assinado. Já usa o Neetechs OS 0.2.0? Não reinstale; execute: sudo apt update e depois: sudo apt upgrade. Um sistema instalado pode se tornar Neetechs Complete: sudo apt install neetechs-complete. Não há atualização testada a partir da 0.1.0; instale do zero.",
+        "ru": "Один и тот же образ запускается в live-режиме или устанавливается. Сначала сохраните данные и попробуйте live-режим. Обновления поступают через подписанный APT. Уже используете Neetechs OS 0.2.0? Не переустанавливайте; выполните: sudo apt update, затем: sudo apt upgrade. Установленную систему можно превратить в Neetechs Complete: sudo apt install neetechs-complete. Обновление с 0.1.0 не проверялось; устанавливайте заново.",
+        "zh": "同一镜像可 Live 启动，也可安装。请先备份数据并体验 Live 模式。更新通过签名的 APT 提供。已在使用 Neetechs OS 0.2.0？无需重装，请运行：sudo apt update，然后运行：sudo apt upgrade。已安装的系统可变为 Neetechs Complete：sudo apt install neetechs-complete。从 0.1.0 升级未经测试，请全新安装。"
+      },
+      "requirements": {
+        "en": "64-bit Intel or AMD computer with BIOS or UEFI, 4 GB of memory, 20 GB of disk and a USB stick of 4 GB or more. Turn Secure Boot off if the stick does not start; it is untested. No internet connection is needed to install.",
+        "ar": "حاسوب Intel أو AMD بمعمارية 64 بت مع BIOS أو UEFI، وذاكرة 4 غيغابايت، وقرص 20 غيغابايت، وذاكرة USB بسعة 4 غيغابايت أو أكثر. عطّل Secure Boot إذا لم تُقلع الذاكرة؛ فهو غير مختبر. لا يلزم اتصال بالإنترنت للتثبيت.",
+        "sv": "64-bitars Intel- eller AMD-dator med BIOS eller UEFI, 4 GB minne, 20 GB disk och ett USB-minne på minst 4 GB. Stäng av Secure Boot om minnet inte startar; det är inte testat. Ingen internetanslutning behövs för att installera.",
+        "de": "64-Bit-Computer mit Intel oder AMD und BIOS oder UEFI, 4 GB Arbeitsspeicher, 20 GB Festplattenplatz und ein USB-Stick ab 4 GB. Secure Boot ausschalten, falls der Stick nicht startet; es ist ungetestet. Zur Installation ist keine Internetverbindung nötig.",
+        "es": "Equipo Intel o AMD de 64 bits con BIOS o UEFI, 4 GB de memoria, 20 GB de disco y una memoria USB de 4 GB o más. Desactiva Secure Boot si la memoria no arranca; no se ha probado. No hace falta conexión a Internet para instalar.",
+        "fr": "Ordinateur Intel ou AMD 64 bits avec BIOS ou UEFI, 4 Go de mémoire, 20 Go de disque et une clé USB de 4 Go ou plus. Désactivez Secure Boot si la clé ne démarre pas ; il n’est pas testé. Aucune connexion Internet n’est nécessaire pour l’installation.",
+        "pt": "Computador Intel ou AMD de 64 bits com BIOS ou UEFI, 4 GB de memória, 20 GB de disco e um pendrive de 4 GB ou mais. Desative o Secure Boot se o pendrive não iniciar; ele não foi testado. Não é preciso conexão com a internet para instalar.",
+        "ru": "64-разрядный компьютер Intel или AMD с BIOS или UEFI, 4 ГБ памяти, 20 ГБ на диске и USB-накопитель от 4 ГБ. Отключите Secure Boot, если накопитель не загружается; этот режим не проверялся. Для установки подключение к интернету не требуется.",
+        "zh": "64 位 Intel 或 AMD 电脑（BIOS 或 UEFI）、4 GB 内存、20 GB 磁盘空间，以及 4 GB 或更大的 U 盘。如果 U 盘无法启动，请关闭 Secure Boot；该功能尚未测试。安装时无需网络连接。"
       }
     },
     {
@@ -100,24 +112,25 @@
     {
       "id": "environment",
       "description": {
-        "en": "Experimental Wayland desktop environment for Debian 13 AMD64, added next to your current desktop, and the desktop of Neetechs OS. Installation and upgrade passed on a clean Debian 13; sign-in and screen locking passed in Neetechs OS in virtual machines. Real computers are untested. This package is not a bootable operating system.",
-        "ar": "بيئة سطح مكتب Wayland تجريبية لديبيان 13 AMD64 تُضاف إلى جانب سطح مكتبك الحالي، وهي سطح مكتب Neetechs OS. نجح التثبيت والترقية على ديبيان 13 نظيف، ونجح تسجيل الدخول وقفل الشاشة في Neetechs OS داخل أجهزة افتراضية. لم تُختبر الأجهزة الحقيقية. هذه الحزمة ليست نظام تشغيل قابلاً للإقلاع.",
-        "sv": "Experimentell Wayland-skrivbordsmiljö för Debian 13 AMD64 som läggs till bredvid ditt nuvarande skrivbord, och skrivbordet i Neetechs OS. Installation och uppgradering godkändes på en ren Debian 13; inloggning och skärmlås godkändes i Neetechs OS i virtuella maskiner. Riktiga datorer är inte testade. Paketet är inte ett startbart operativsystem.",
-        "de": "Experimentelle Wayland-Desktopumgebung für Debian 13 AMD64, zusätzlich zum vorhandenen Desktop, und der Desktop von Neetechs OS. Installation und Upgrade waren auf einem sauberen Debian 13 erfolgreich, Anmeldung und Bildschirmsperre in Neetechs OS in virtuellen Maschinen. Echte Computer sind ungetestet. Dieses Paket ist kein bootfähiges Betriebssystem.",
-        "es": "Entorno de escritorio Wayland experimental para Debian 13 AMD64, que se añade junto a tu escritorio actual, y escritorio de Neetechs OS. La instalación y la actualización se superaron en un Debian 13 limpio; el inicio de sesión y el bloqueo de pantalla, en Neetechs OS en máquinas virtuales. Los equipos reales no se han probado. Este paquete no es un sistema operativo arrancable.",
-        "fr": "Environnement de bureau Wayland expérimental pour Debian 13 AMD64, ajouté à côté de votre bureau actuel, et bureau de Neetechs OS. L’installation et la mise à niveau ont réussi sur un Debian 13 propre ; la connexion et le verrouillage de l’écran, dans Neetechs OS en machines virtuelles. Les ordinateurs réels ne sont pas testés. Ce paquet n’est pas un système amorçable.",
-        "pt": "Ambiente de desktop Wayland experimental para Debian 13 AMD64, adicionado ao lado do seu desktop atual, e o desktop do Neetechs OS. A instalação e a atualização passaram em um Debian 13 limpo; o login e o bloqueio de tela, no Neetechs OS em máquinas virtuais. Computadores reais não foram testados. Este pacote não é um sistema operacional inicializável.",
-        "ru": "Экспериментальная среда рабочего стола Wayland для Debian 13 AMD64, которая добавляется рядом с текущим рабочим столом, и рабочий стол Neetechs OS. Установка и обновление проверены на чистой Debian 13, вход и блокировка экрана — в Neetechs OS в виртуальных машинах. Реальные компьютеры не проверялись. Этот пакет не является загрузочной ОС.",
-        "zh": "适用于 Debian 13 AMD64 的实验性 Wayland 桌面环境，可与现有桌面并存，也是 Neetechs OS 的桌面。安装和升级已在全新 Debian 13 上通过；登录和锁屏已在虚拟机中的 Neetechs OS 上通过。尚未在真实电脑上测试。此软件包不是可启动的操作系统。"
+        "en": "Experimental Wayland desktop environment for Debian 13 AMD64, added next to your current desktop, and the desktop of Neetechs OS. Selectable layouts, Files, Settings, notifications, power modes including AI Mode, and screen locking, in English, Swedish and Arabic. Installation and upgrade passed on a clean Debian 13; sign-in and screen locking passed in Neetechs OS in virtual machines. Real computers are untested. This package is not a bootable operating system.",
+        "ar": "بيئة سطح مكتب Wayland تجريبية لديبيان 13 AMD64 تُضاف إلى جانب سطح مكتبك الحالي، وهي سطح مكتب Neetechs OS. تشمل تخطيطات قابلة للاختيار والملفات والإعدادات والإشعارات وأوضاع الطاقة ومنها وضع الذكاء الاصطناعي وقفل الشاشة، بالعربية والإنجليزية والسويدية. نجح التثبيت والترقية على ديبيان 13 نظيف، ونجح تسجيل الدخول وقفل الشاشة في Neetechs OS في أجهزة افتراضية. لم تُختبر الأجهزة الحقيقية. هذه الحزمة ليست نظام تشغيل قابلاً للإقلاع.",
+        "sv": "Experimentell Wayland-skrivbordsmiljö för Debian 13 AMD64 som läggs till bredvid ditt nuvarande skrivbord, och skrivbordet i Neetechs OS. Valbara layouter, Filer, Inställningar, aviseringar, energilägen med AI-läge och skärmlås, på svenska, engelska och arabiska. Installation och uppgradering godkändes på en ren Debian 13; inloggning och skärmlås godkändes i Neetechs OS i virtuella maskiner. Riktiga datorer är inte testade. Paketet är inte ett startbart operativsystem.",
+        "de": "Experimentelle Wayland-Desktopumgebung für Debian 13 AMD64, die neben dem vorhandenen Desktop installiert wird, und der Desktop von Neetechs OS. Wählbare Layouts, Dateien, Einstellungen, Benachrichtigungen, Energiemodi einschließlich AI Mode und Bildschirmsperre, auf Englisch, Schwedisch und Arabisch. Installation und Upgrade bestanden auf einem sauberen Debian 13; Anmeldung und Bildschirmsperre bestanden in Neetechs OS in virtuellen Maschinen. Echte Computer sind ungetestet. Dieses Paket ist kein bootfähiges Betriebssystem.",
+        "es": "Entorno de escritorio Wayland experimental para Debian 13 AMD64 que se añade junto a tu escritorio actual, y el escritorio de Neetechs OS. Diseños seleccionables, Archivos, Ajustes, notificaciones, modos de energía con AI Mode y bloqueo de pantalla, en inglés, sueco y árabe. La instalación y la actualización se superaron en un Debian 13 limpio; el inicio de sesión y el bloqueo de pantalla, en Neetechs OS en máquinas virtuales. No se ha probado en equipos reales. Este paquete no es un sistema operativo arrancable.",
+        "fr": "Environnement de bureau Wayland expérimental pour Debian 13 AMD64, ajouté à côté de votre bureau actuel, et bureau de Neetechs OS. Dispositions au choix, Fichiers, Paramètres, notifications, modes d’énergie dont AI Mode et verrouillage de l’écran, en anglais, suédois et arabe. L’installation et la mise à niveau ont réussi sur un Debian 13 vierge ; la connexion et le verrouillage de l’écran ont réussi dans Neetechs OS en machines virtuelles. Les ordinateurs réels ne sont pas testés. Ce paquet n’est pas un système d’exploitation amorçable.",
+        "pt": "Ambiente de trabalho Wayland experimental para Debian 13 AMD64, adicionado ao lado do seu ambiente atual, e o ambiente do Neetechs OS. Layouts à escolha, Arquivos, Configurações, notificações, modos de energia com AI Mode e bloqueio de tela, em inglês, sueco e árabe. A instalação e a atualização passaram em um Debian 13 limpo; o login e o bloqueio de tela passaram no Neetechs OS em máquinas virtuais. Computadores reais não foram testados. Este pacote não é um sistema operacional inicializável.",
+        "ru": "Экспериментальная среда рабочего стола Wayland для Debian 13 AMD64, которая добавляется к текущему рабочему столу, и рабочий стол Neetechs OS. Выбор раскладок, файлы, настройки, уведомления, режимы питания, включая AI Mode, и блокировка экрана на английском, шведском и арабском языках. Установка и обновление прошли на чистой Debian 13; вход и блокировка экрана прошли в Neetechs OS в виртуальных машинах. Реальные компьютеры не проверялись. Этот пакет не является загрузочной ОС.",
+        "zh": "适用于 Debian 13 AMD64 的实验性 Wayland 桌面环境，可与现有桌面并存，也是 Neetechs OS 的桌面。提供可选布局、文件、设置、通知、包括 AI Mode 在内的电源模式和锁屏，支持英语、瑞典语和阿拉伯语。安装和升级已在全新的 Debian 13 上通过；登录和锁屏已在虚拟机中的 Neetechs OS 上通过。尚未在真实电脑上测试。此软件包不是可启动的操作系统。"
       },
       "release": {
-        "version": "0.3.0",
-        "tag": "environment-v0.3.0",
-        "asset": "neetechs-environment_0.3.0_amd64.deb",
+        "version": "0.3.16",
+        "tag": "environment-v0.3.16",
+        "asset": "neetechs-environment_0.3.16_amd64.deb",
         "kind": "deb",
         "architecture": "AMD64",
-        "sizeBytes": 1006536,
-        "sha256": "4eca3711aab2f5bcf2c86ca556249fdbc4380c53314b171013e99ff58353bec6",
+        "sizeBytes": 1534238,
+        "sha256": "b217a23ae355cecde01db4337b2bae63e037c63287b91408b7b76e8be4837a68",
+        "releasedOn": "2026-12-30",
         "channel": "alpha",
         "notice": {
           "en": "Experimental: keep another desktop installed. SHA256SUMS is signed with the Neetechs archive key; the release notes explain how to verify it. ARM64 is not available.",
@@ -142,25 +155,16 @@
         "ru": "Установите через APT в Debian 13. Сначала добавьте packages.neetechs.com, как описано в примечаниях к выпуску, затем выполните: sudo apt update и: sudo apt install neetechs-environment. APT проверяет подпись и доставляет обновления. На реальных компьютерах не тестировалось.",
         "zh": "在 Debian 13 上通过 APT 安装。请先按发行说明添加 packages.neetechs.com，然后运行：sudo apt update，再运行：sudo apt install neetechs-environment。APT 会验证签名并提供更新。尚未在真实电脑上测试。"
       },
-      "aptRelease": {
-        "version": "0.3.1",
-        "asset": "neetechs-environment_0.3.1_amd64.deb",
-        "kind": "deb",
-        "architecture": "AMD64",
-        "sizeBytes": 1022252,
-        "sha256": "0db4a14cc4d7edee555d5c05fade4c856d406f3c3f7654ae94ff0676278f7ce7",
-        "channel": "alpha",
-        "notice": {
-          "en": "Experimental: keep another desktop installed. Version 0.3.1 passed 41 automated build tests and installation in a disposable Debian 13 client. The package is available from the signed Neetechs APT archive; prefer APT for verified updates. Physical hardware and ARM64 are not qualified.",
-          "ar": "إصدار تجريبي: احتفظ بسطح مكتب آخر مثبتاً. اجتاز الإصدار 0.3.1 اختبارات البناء الآلية الـ41 والتثبيت في بيئة ديبيان 13 مؤقتة. الحزمة متاحة من أرشيف APT الموقّع الخاص بـ Neetechs؛ يُفضّل استخدام APT للتحقق من التحديثات. لم يُعتمد العتاد الفعلي أو ARM64.",
-          "sv": "Experimentell: behåll ett annat skrivbord installerat. Version 0.3.1 klarade 41 automatiserade byggtester och installation i en tillfällig Debian 13-miljö. Paketet finns i Neetechs signerade APT-arkiv; använd helst APT för verifierade uppdateringar. Fysisk hårdvara och ARM64 är inte kvalificerade.",
-          "de": "Experimentell: Behalten Sie eine andere Desktopumgebung installiert. Version 0.3.1 bestand 41 automatisierte Build-Tests und die Installation in einer temporären Debian-13-Umgebung. Das Paket ist im signierten Neetechs-APT-Archiv verfügbar; verwenden Sie vorzugsweise APT für verifizierte Updates. Physische Hardware und ARM64 sind nicht qualifiziert.",
-          "es": "Experimental: conserva otro escritorio instalado. La versión 0.3.1 superó 41 pruebas automatizadas de compilación y la instalación en un entorno temporal de Debian 13. El paquete está disponible en el archivo APT firmado de Neetechs; utiliza preferiblemente APT para actualizaciones verificadas. El hardware físico y ARM64 no están validados.",
-          "fr": "Expérimental : conservez un autre bureau installé. La version 0.3.1 a réussi 41 tests automatisés de compilation et l’installation dans un environnement Debian 13 temporaire. Le paquet est disponible dans l’archive APT signée de Neetechs ; privilégiez APT pour les mises à jour vérifiées. Le matériel physique et ARM64 ne sont pas qualifiés.",
-          "pt": "Experimental: mantenha outro ambiente de trabalho instalado. A versão 0.3.1 passou em 41 testes automatizados de compilação e na instalação em um ambiente temporário Debian 13. O pacote está disponível no arquivo APT assinado da Neetechs; prefira APT para atualizações verificadas. Hardware físico e ARM64 não foram qualificados.",
-          "ru": "Экспериментальная версия: сохраните другую рабочую среду установленной. Версия 0.3.1 прошла 41 автоматизированный тест сборки и установку во временной среде Debian 13. Пакет доступен в подписанном архиве APT Neetechs; используйте APT для проверенных обновлений. Физическое оборудование и ARM64 не прошли квалификацию.",
-          "zh": "实验版本：请保留另一套已安装的桌面环境。0.3.1 通过了 41 项自动化构建测试，并成功安装在临时 Debian 13 环境中。软件包来自 Neetechs 签名的 APT 归档；建议使用 APT 获取经验证的更新。尚未完成实际硬件与 ARM64 的验证。"
-        }
+      "requirements": {
+        "en": "Debian 13 (trixie) on a 64-bit Intel or AMD computer, administrator rights and an internet connection. The download is about 360 MB, or 1 GB with the recommended apps.",
+        "ar": "ديبيان 13 ‏(trixie) على حاسوب Intel أو AMD بمعمارية 64 بت، وصلاحيات المسؤول، واتصال بالإنترنت. حجم التنزيل نحو 360 ميغابايت، أو 1 غيغابايت مع التطبيقات الموصى بها.",
+        "sv": "Debian 13 (trixie) på en 64-bitars Intel- eller AMD-dator, administratörsrättigheter och internetanslutning. Hämtningen är cirka 360 MB, eller 1 GB med de rekommenderade apparna.",
+        "de": "Debian 13 (trixie) auf einem 64-Bit-Computer mit Intel oder AMD, Administratorrechte und eine Internetverbindung. Der Download umfasst etwa 360 MB, mit den empfohlenen Anwendungen 1 GB.",
+        "es": "Debian 13 (trixie) en un equipo Intel o AMD de 64 bits, derechos de administrador y conexión a Internet. La descarga ocupa unos 360 MB, o 1 GB con las aplicaciones recomendadas.",
+        "fr": "Debian 13 (trixie) sur un ordinateur Intel ou AMD 64 bits, des droits d’administrateur et une connexion Internet. Le téléchargement fait environ 360 Mo, ou 1 Go avec les applications recommandées.",
+        "pt": "Debian 13 (trixie) em um computador Intel ou AMD de 64 bits, direitos de administrador e conexão com a internet. O download tem cerca de 360 MB, ou 1 GB com os aplicativos recomendados.",
+        "ru": "Debian 13 (trixie) на 64-разрядном компьютере Intel или AMD, права администратора и подключение к интернету. Загрузка — около 360 МБ, с рекомендуемыми приложениями — 1 ГБ.",
+        "zh": "运行 Debian 13 (trixie) 的 64 位 Intel 或 AMD 电脑、管理员权限和网络连接。下载量约 360 MB，包含推荐应用时约 1 GB。"
       }
     },
     {
