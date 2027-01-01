@@ -15,18 +15,18 @@
         "zh": "基于 Debian 13 的操作系统，以原生 Neetechs Environment 为桌面，并附带 Xfce 用于恢复。Live 启动、安装、登录、锁屏和签名更新已在虚拟机中通过测试（BIOS 和 UEFI）。尚未在实际硬件上测试。无需 Neetechs 账户即可使用。"
       },
       "release": {
-        "version": "0.2.1",
-        "tag": "os-v0.2.1",
-        "asset": "neetechs-os-0.2.1-amd64.hybrid.iso",
+        "version": "0.2.2",
+        "tag": "os-v0.2.2",
+        "asset": "neetechs-os-0.2.2-amd64.hybrid.iso",
         "parts": [
-          "neetechs-os-0.2.1-amd64.hybrid.iso.1.part",
-          "neetechs-os-0.2.1-amd64.hybrid.iso.2.part"
+          "neetechs-os-0.2.2-amd64.hybrid.iso.1.part",
+          "neetechs-os-0.2.2-amd64.hybrid.iso.2.part"
         ],
         "kind": "iso",
         "architecture": "AMD64",
-        "sizeBytes": 2516582400,
-        "sha256": "8de37f4aef1583344976664f7c814ce7adaee49744c168493ec50dcd7c258911",
-        "releasedOn": "2026-12-30",
+        "sizeBytes": 2614689792,
+        "sha256": "f8ccbbf322fefb3d6d66f35e6c60e105565f9150c9b204c66602b5a53b779a1a",
+        "releasedOn": "2027-01-01",
         "channel": "preview",
         "notice": {
           "en": "Experimental. The image comes in two parts: download both and join them as the release notes explain. Never write a single part to a USB stick. The SHA-256 is that of the joined file, and SHA256SUMS is signed with the Neetechs archive key. ARM64 is not available.",
@@ -41,15 +41,15 @@
         }
       },
       "installation": {
-        "en": "The same image starts live or installs. Back up your data and try the live mode first. Updates come through signed APT. Already using Neetechs OS 0.2.0? Do not reinstall; run: sudo apt update, then: sudo apt upgrade. Installed systems can become Neetechs Complete: sudo apt install neetechs-complete. There is no tested upgrade from 0.1.0; install fresh.",
-        "ar": "الصورة نفسها تعمل مباشرة أو تُثبَّت. انسخ بياناتك احتياطياً وجرّب الوضع المباشر أولاً. تصل التحديثات عبر APT موقّع. هل تستخدم Neetechs OS 0.2.0 بالفعل؟ لا تُعد التثبيت؛ شغّل: sudo apt update ثم: sudo apt upgrade. يمكن تحويل النظام المثبّت إلى Neetechs Complete: sudo apt install neetechs-complete. لا توجد ترقية مختبرة من 0.1.0؛ ثبّت من جديد.",
-        "sv": "Samma avbild startar live eller installeras. Säkerhetskopiera och prova live-läget först. Uppdateringar kommer via signerad APT. Har du redan Neetechs OS 0.2.0? Installera inte om; kör: sudo apt update och sedan: sudo apt upgrade. Installerade system kan bli Neetechs Complete: sudo apt install neetechs-complete. Det finns ingen testad uppgradering från 0.1.0; installera från början.",
-        "de": "Dasselbe Abbild startet live oder wird installiert. Vorher Daten sichern und den Live-Modus testen. Updates kommen über signiertes APT. Sie nutzen bereits Neetechs OS 0.2.0? Nicht neu installieren, sondern ausführen: sudo apt update, danach: sudo apt upgrade. Installierte Systeme werden zu Neetechs Complete mit: sudo apt install neetechs-complete. Ein Upgrade von 0.1.0 ist nicht getestet; bitte neu installieren.",
-        "es": "La misma imagen arranca en vivo o se instala. Haz una copia de seguridad y prueba antes el modo en vivo. Las actualizaciones llegan por APT firmado. ¿Ya usas Neetechs OS 0.2.0? No reinstales; ejecuta: sudo apt update y después: sudo apt upgrade. Un sistema instalado puede convertirse en Neetechs Complete: sudo apt install neetechs-complete. No hay actualización probada desde 0.1.0; instala desde cero.",
-        "fr": "La même image démarre en live ou s’installe. Sauvegardez vos données et essayez d’abord le mode live. Les mises à jour arrivent par APT signé. Vous utilisez déjà Neetechs OS 0.2.0 ? Ne réinstallez pas ; exécutez : sudo apt update, puis : sudo apt upgrade. Un système installé peut devenir Neetechs Complete : sudo apt install neetechs-complete. Aucune mise à niveau depuis 0.1.0 n’est testée ; faites une nouvelle installation.",
-        "pt": "A mesma imagem inicia em modo live ou é instalada. Faça backup dos dados e teste antes o modo live. As atualizações chegam por APT assinado. Já usa o Neetechs OS 0.2.0? Não reinstale; execute: sudo apt update e depois: sudo apt upgrade. Um sistema instalado pode se tornar Neetechs Complete: sudo apt install neetechs-complete. Não há atualização testada a partir da 0.1.0; instale do zero.",
-        "ru": "Один и тот же образ запускается в live-режиме или устанавливается. Сначала сохраните данные и попробуйте live-режим. Обновления поступают через подписанный APT. Уже используете Neetechs OS 0.2.0? Не переустанавливайте; выполните: sudo apt update, затем: sudo apt upgrade. Установленную систему можно превратить в Neetechs Complete: sudo apt install neetechs-complete. Обновление с 0.1.0 не проверялось; устанавливайте заново.",
-        "zh": "同一镜像可 Live 启动，也可安装。请先备份数据并体验 Live 模式。更新通过签名的 APT 提供。已在使用 Neetechs OS 0.2.0？无需重装，请运行：sudo apt update，然后运行：sudo apt upgrade。已安装的系统可变为 Neetechs Complete：sudo apt install neetechs-complete。从 0.1.0 升级未经测试，请全新安装。"
+        "en": "The same image starts live or installs. Back up your data and try the live mode first. Updates come through signed APT. Already using Neetechs OS 0.2.1? Do not reinstall; run: sudo apt update, then: sudo apt upgrade. Installed systems can become Neetechs Complete: sudo apt install neetechs-complete. There is no tested upgrade from 0.1.0; install fresh.",
+        "ar": "الصورة نفسها تعمل مباشرة أو تُثبَّت. انسخ بياناتك احتياطياً وجرّب الوضع المباشر أولاً. تصل التحديثات عبر APT موقّع. هل تستخدم Neetechs OS 0.2.1 بالفعل؟ لا تُعد التثبيت؛ شغّل: sudo apt update ثم: sudo apt upgrade. يمكن تحويل النظام المثبّت إلى Neetechs Complete: sudo apt install neetechs-complete. لا توجد ترقية مختبرة من 0.1.0؛ ثبّت من جديد.",
+        "sv": "Samma avbild startar live eller installeras. Säkerhetskopiera och prova live-läget först. Uppdateringar kommer via signerad APT. Har du redan Neetechs OS 0.2.1? Installera inte om; kör: sudo apt update och sedan: sudo apt upgrade. Installerade system kan bli Neetechs Complete: sudo apt install neetechs-complete. Det finns ingen testad uppgradering från 0.1.0; installera från början.",
+        "de": "Dasselbe Abbild startet live oder wird installiert. Vorher Daten sichern und den Live-Modus testen. Updates kommen über signiertes APT. Sie nutzen bereits Neetechs OS 0.2.1? Nicht neu installieren, sondern ausführen: sudo apt update, danach: sudo apt upgrade. Installierte Systeme werden zu Neetechs Complete mit: sudo apt install neetechs-complete. Ein Upgrade von 0.1.0 ist nicht getestet; bitte neu installieren.",
+        "es": "La misma imagen arranca en vivo o se instala. Haz una copia de seguridad y prueba antes el modo en vivo. Las actualizaciones llegan por APT firmado. ¿Ya usas Neetechs OS 0.2.1? No reinstales; ejecuta: sudo apt update y después: sudo apt upgrade. Un sistema instalado puede convertirse en Neetechs Complete: sudo apt install neetechs-complete. No hay actualización probada desde 0.1.0; instala desde cero.",
+        "fr": "La même image démarre en live ou s’installe. Sauvegardez vos données et essayez d’abord le mode live. Les mises à jour arrivent par APT signé. Vous utilisez déjà Neetechs OS 0.2.1 ? Ne réinstallez pas ; exécutez : sudo apt update, puis : sudo apt upgrade. Un système installé peut devenir Neetechs Complete : sudo apt install neetechs-complete. Aucune mise à niveau depuis 0.1.0 n’est testée ; faites une nouvelle installation.",
+        "pt": "A mesma imagem inicia em modo live ou é instalada. Faça backup dos dados e teste antes o modo live. As atualizações chegam por APT assinado. Já usa o Neetechs OS 0.2.1? Não reinstale; execute: sudo apt update e depois: sudo apt upgrade. Um sistema instalado pode se tornar Neetechs Complete: sudo apt install neetechs-complete. Não há atualização testada a partir da 0.1.0; instale do zero.",
+        "ru": "Один и тот же образ запускается в live-режиме или устанавливается. Сначала сохраните данные и попробуйте live-режим. Обновления поступают через подписанный APT. Уже используете Neetechs OS 0.2.1? Не переустанавливайте; выполните: sudo apt update, затем: sudo apt upgrade. Установленную систему можно превратить в Neetechs Complete: sudo apt install neetechs-complete. Обновление с 0.1.0 не проверялось; устанавливайте заново.",
+        "zh": "同一镜像可 Live 启动，也可安装。请先备份数据并体验 Live 模式。更新通过签名的 APT 提供。已在使用 Neetechs OS 0.2.1？无需重装，请运行：sudo apt update，然后运行：sudo apt upgrade。已安装的系统可变为 Neetechs Complete：sudo apt install neetechs-complete。从 0.1.0 升级未经测试，请全新安装。"
       },
       "requirements": {
         "en": "64-bit Intel or AMD computer with BIOS or UEFI, 4 GB of memory, 20 GB of disk and a USB stick of 4 GB or more. Turn Secure Boot off if the stick does not start; it is untested. No internet connection is needed to install.",
@@ -123,14 +123,14 @@
         "zh": "适用于 Debian 13 AMD64 的实验性 Wayland 桌面环境，可与现有桌面并存，也是 Neetechs OS 的桌面。提供可选布局、文件、设置、通知、包括 AI Mode 在内的电源模式和锁屏，支持英语、瑞典语和阿拉伯语。安装和升级已在全新的 Debian 13 上通过；登录和锁屏已在虚拟机中的 Neetechs OS 上通过。尚未在真实电脑上测试。此软件包不是可启动的操作系统。"
       },
       "release": {
-        "version": "0.3.16",
-        "tag": "environment-v0.3.16",
-        "asset": "neetechs-environment_0.3.16_amd64.deb",
+        "version": "0.3.18",
+        "tag": "environment-v0.3.18",
+        "asset": "neetechs-environment_0.3.18_amd64.deb",
         "kind": "deb",
         "architecture": "AMD64",
-        "sizeBytes": 1534238,
-        "sha256": "b217a23ae355cecde01db4337b2bae63e037c63287b91408b7b76e8be4837a68",
-        "releasedOn": "2026-12-30",
+        "sizeBytes": 2687708,
+        "sha256": "d65a72856659a7b1701bc5ff45d4d2332dcbd1abf25d4f95d91543fe8ef562f1",
+        "releasedOn": "2027-01-01",
         "channel": "alpha",
         "notice": {
           "en": "Experimental: keep another desktop installed. SHA256SUMS is signed with the Neetechs archive key; the release notes explain how to verify it. ARM64 is not available.",
